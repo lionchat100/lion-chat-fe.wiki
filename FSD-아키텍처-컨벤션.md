@@ -1,0 +1,16 @@
+- app
+    - 라우팅 및 상태 관리 계층
+    - `App Router` 기반 프레젠테이션 영역
+- pages
+    - 페이지 전체 구성 계층
+- widgets
+    - 복합적 하위 계층 조합 계층
+- features
+    - 유저 중심 기능 계층
+    - `C.R.D`(Mutation) 기능 정의
+- entities
+    - 핵심 도메인 단위(DB Entity) 계층
+    - `R`(Read) 기능 정의
+- shared
+    - 공통 유틸 및 컴포넌트
+    - `api`, `config`, `lib` 정의
